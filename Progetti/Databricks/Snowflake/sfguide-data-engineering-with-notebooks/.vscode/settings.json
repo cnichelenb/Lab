@@ -1,0 +1,23 @@
+{
+    "sqltools.connections": [
+        {
+            "authenticator": "SNOWFLAKE",
+            "ocspOptions": {
+                "ocspFailOpen": true
+            },
+            "snowflakeOptions": {
+                "clientSessionKeepAlive": true,
+                "clientSessionKeepAliveHeartbeatFrequency": 3600
+            },
+            "previewLimit": 50,
+            "driver": "Snowflake",
+            "name": "Snowflake Data Engineering",
+            "account": "pogbdez-rjb91000",
+            "username": "cnichele",
+            "password": "3CzKqJXBXA8IiP1sRiz6",
+            "database": "SNOWFLAKE_LEARNING_DB",
+            "warehouse": "COMPUTE_WH"
+        }
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:system"
+}

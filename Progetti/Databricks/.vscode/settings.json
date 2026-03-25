@@ -1,0 +1,33 @@
+{
+    "jupyter.interactiveWindow.cellMarker.codeRegex": "^# COMMAND ----------|^# Databricks notebook source|^(#\\s*%%|#\\s*\\<codecell\\>|#\\s*In\\[\\d*?\\]|#\\s*In\\[ \\])",
+    "jupyter.interactiveWindow.cellMarker.default": "# COMMAND ----------",
+    "sqltools.connections": [
+        {
+            "connectionMethod": "Hostname and Token",
+            "catalog": "hive_metastore",
+            "previewLimit": 50,
+            "driver": "Databricks",
+            "name": "Nimbus Lab",
+            "host": "dbc-244d19b7-671d.cloud.databricks.com",
+            "path": "/sql/1.0/warehouses/db7d9772dcadd2e2"
+        },
+        {
+            "authenticator": "SNOWFLAKE",
+            "ocspOptions": {
+                "ocspFailOpen": true
+            },
+            "snowflakeOptions": {
+                "clientSessionKeepAlive": true,
+                "clientSessionKeepAliveHeartbeatFrequency": 3600
+            },
+            "previewLimit": 50,
+            "driver": "Snowflake",
+            "name": "Nimbus Lab SF",
+            "account": "pogbdez-rjb91000",
+            "username": "cnichele",
+            "password": "3CzKqJXBXA8IiP1sRiz6",
+            "database": "SNOWFLAKE_LEARNING_DB",
+            "warehouse": "COMPUTE_WH"
+        }
+    ]
+}
